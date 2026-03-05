@@ -1,16 +1,24 @@
-## Hi there 👋
+# Kevin Haynie
 
-<!--
-**AA-Kevin-tech/AA-Kevin-tech** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Automation & AI Systems Builder
 
-Here are some ideas to get you started:
+I build operational systems that integrate AI, automation, and real-world business workflows.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Current Projects
+- AI Agents for operational automation
+- Governance layers for LLM systems
+- Automation workflows using n8n
+- Internal tools for multi-location businesses
+
+## Tech Stack
+Python  
+JavaScript  
+Flask  
+n8n  
+PostgreSQL  
+Docker  
+
+## Focus
+AI operations architecture  
+automation pipelines  
+business systems
