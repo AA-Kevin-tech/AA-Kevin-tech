@@ -9,6 +9,7 @@ I build operational systems that integrate AI, automation, and real-world busine
 - Governance layers for LLM systems
 - Automation workflows using n8n
 - Internal tools for multi-location businesses
+- Internal POS systems
 
 ## Tech Stack
 Python  
