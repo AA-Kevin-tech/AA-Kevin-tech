@@ -25,7 +25,7 @@ Areas I work in:
 
 <p align="center">
 
-<img src="https://skillicons.dev/icons?i=python,javascript,typescript,sql,docker,linux,git,github,vscode&perline=6" />
+<img src="https://skillicons.dev/icons?i=python,js,ts,postgres,docker,linux,git,github,vscode&perline=5" />
 
 </p>
 
